@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/ElenaCF/author-wesbite-fantasy-1#readme",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.8"
+    "@11ty/eleventy": "^3.1.8",
+    "bootstrap": "^5.3.9"
   }
 }
