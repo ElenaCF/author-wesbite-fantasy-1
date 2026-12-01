@@ -1,0 +1,24 @@
+{
+  "name": "author-wesbite-fantasy-1",
+  "version": "1.0.0",
+  "description": "Test Website for Author's Website Creation Business. Made with Eleventy, Bootstrap 5, and Pages CMS.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ElenaCF/author-wesbite-fantasy-1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ElenaCF/author-wesbite-fantasy-1/issues"
+  },
+  "homepage": "https://github.com/ElenaCF/author-wesbite-fantasy-1#readme",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}
