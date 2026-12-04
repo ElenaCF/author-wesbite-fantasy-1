@@ -1,12 +1,17 @@
 media:
-  input: src/media
+  input: public/media
   output: /media
 
 content:
   - name: pages
     label: Pages
     type: collection
-    path: src/pages
+    path: content
+    fields:
+      - name: title
+        label: Page title
+        type: string
+
   - name: navigation
     label: Navigation
     type: file
@@ -14,16 +19,13 @@ content:
     fields:
       - name: items
         label: Menu items
-        type: block
+        type: object
         list: true
-        blocks:
-          - name: link
-            label: Navigation link
-            fields:
-              - name: label
-                label: Menu label
-                type: string
+        fields:
+          - name: label
+            label: Menu label
+            type: string
 
-              - name: url
-                label: Link URL
-                type: string
+          - name: url
+            label: Menu URL
+            type: string

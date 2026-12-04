@@ -1,6 +1,6 @@
 ---
 layout: base.njk
-title: James M. Harris
+title: Home
 ---
 # The Halo of Hellfire Trilogy
 
