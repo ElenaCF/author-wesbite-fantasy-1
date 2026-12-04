@@ -4,6 +4,8 @@
   "description": "Test Website for Author's Website Creation Business. Made with Eleventy, Bootstrap 5, and Pages CMS.",
   "main": "index.js",
   "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -21,6 +23,7 @@
   "dependencies": {
     "@11ty/eleventy": "^3.1.8",
     "@11ty/eleventy-img": "^7.1.1",
-    "bootstrap": "^5.3.9"
+    "bootstrap": "^5.3.9",
+    "js-yaml": "^5.5.0"
   }
 }

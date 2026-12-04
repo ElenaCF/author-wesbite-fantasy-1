@@ -1,12 +1,12 @@
 media:
-  input: public/media
+  input: src/media
   output: /media
 
 content:
   - name: pages
     label: Pages
     type: collection
-    path: content
+    path: src/pages
     fields:
       - name: title
         label: Page title
@@ -15,7 +15,7 @@ content:
   - name: navigation
     label: Navigation
     type: file
-    path: _data/navigation.yml
+    path: src/_data/navigation.yml
     fields:
       - name: items
         label: Menu items
