@@ -7,3 +7,23 @@ content:
     label: Pages
     type: collection
     path: src/pages
+  - name: navigation
+    label: Navigation
+    type: file
+    path: _data/navigation.yml
+    fields:
+      - name: items
+        label: Menu items
+        type: block
+        list: true
+        blocks:
+          - name: link
+            label: Navigation link
+            fields:
+              - name: label
+                label: Menu label
+                type: string
+
+              - name: url
+                label: Link URL
+                type: string
