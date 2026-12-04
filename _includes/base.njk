@@ -8,7 +8,7 @@
   </head>
   <body>
   <header>
-  {{ navigation.items }}
+  {% include "components/navigation.njk" %}
   </header>
     {{ content | safe }}
   </body>
