@@ -8,14 +8,14 @@ items:
   - label: Books
     url: /books/
 
-      - label: Book 1
-        url: /books/book-1/
+  - label: Book 1
+    url: /books/book-1/
 
-      - label: Book 2
-        url: /books/book-2/
+  - label: Book 2
+    url: /books/book-2/
 
-      - label: Book 3
-        url: /books/book-3/
+  - label: Book 3
+    url: /books/book-3/
 
   - label: Contact
     url: /contact/

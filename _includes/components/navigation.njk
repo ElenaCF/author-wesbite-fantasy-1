@@ -1,14 +1,11 @@
-<!-- navigation.html -->
-<nav>
+<nav class="main-navigation">
   <ul>
     {% for item in navigation.items %}
-
       <li>
         <a href="{{ item.url }}">
           {{ item.label }}
         </a>
       </li>
-
     {% endfor %}
   </ul>
 </nav>
